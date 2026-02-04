@@ -1,0 +1,4233 @@
+%PDF-1.3
+%ºß¬à
+3 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 4 0 R
+>>
+endobj
+4 0 obj
+<<
+/Length 3258
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(This transcript is machine generated and may contain text conversion errors.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 771.1970866141732586 Td
+(System at 09:47 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(VENKATESH RADHAKRISHNAN has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 704.6774015748030706 Td
+(System at 09:47 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(GoDaddy does not accept or ask for payment data over chat.  Do not include any) Tj
+T* (payment card information or payment details in this chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 622.0577165354329736 Td
+(System at 09:47 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(AI Assistant has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 555.538031496063013 Td
+(AI Assistant at 09:47 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 531.3648031496063595 Td
+(Hi, this is our virtual assistant!  Tell us how we can help.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 489.0183464566929388 Td
+(You at 09:47 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 464.8451181102362284 Td
+(Both my domains worldtamilacademy.com and kooracademy.com are unreachable) Tj
+T* (\(ERR_CONNECTION_TIMED_OUT\). Could you please check if my hosting server is) Tj
+T* (down or suspended?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 390.2986614173229327 Td
+(AI Assistant at 09:47 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 366.1254330708662224 Td
+(Hi VENKATESH! I'm GoDaddy's AI Assistant. I'd be happy to help you with your) Tj
+T* (unreachable domains.) Tj
+T* () Tj
+T* (I notice you're seeing connection timeout errors for worldtamilacademy.com and) Tj
+T* (kooracademy.com. This could be related to your hosting service. ) Tj
+T* () Tj
+T* (Are you able to access your cPanel dashboard for either of these domains right now?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 227.1789763779528357 Td
+(You at 09:48 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 203.0057480314961822 Td
+(I’m unable to access both of my websites \(worldtamilacademy.com and) Tj
+T* (kooracademy.com\). Both show ERR_CONNECTION_TIMED_OUT. I also confirmed) Tj
+T* (they are down globally. Can you please check if my hosting server is down or) Tj
+T* (suspended?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 112.3592913385828069 Td
+(AI Assistant at 09:48 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 88.1860629921260397 Td
+(I understand both your websites are down globally with timeout errors. Unfortunately, I) Tj
+T* (can't directly check your specific server status or account details.) Tj
+T* () Tj
+T* (Since you're already in your cPanel account view, can you see any error messages or) Tj
+T* (notifications on your dashboard that might indicate server issues or suspension?) Tj
+ET
+endstream
+endobj
+5 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 6 0 R
+>>
+endobj
+6 0 obj
+<<
+/Length 3115
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 09:54 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(Yes, I can access cPanel, but both domains time out globally.) Tj
+T* (Could you please check if my hosting IP is reachable and if the Apache service or DNS) Tj
+T* (zone is correctly configured for these domains?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 714.8238582677165596 Td
+(AI Assistant at 09:54 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 690.6506299212597924 Td
+(I'm glad you can access cPanel. That's a good sign as it means your hosting account is) Tj
+T* (active and not suspended.) Tj
+T* () Tj
+T* (If your websites are timing out but cPanel is accessible, this could indicate an issue) Tj
+T* (with your website configuration rather than server-wide problems.) Tj
+T* () Tj
+T* (Have you made any recent changes to your website files, .htaccess, or DNS settings) Tj
+T* (before noticing these issues?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 535.6041732283464398 Td
+(You at 10:33 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 511.4309448818897863 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 469.0844881889763656 Td
+(You at 10:45 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 444.911259842519712 Td
+(hello) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 402.5648031496062913 Td
+(AI Assistant at 10:45 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 378.3915748031495809 Td
+(Hi VENKATESH! I'm still here to help with your website connection issues. ) Tj
+T* () Tj
+T* (Since you can access cPanel but your websites are timing out globally, I'm wondering if) Tj
+T* (there might be an issue with your website files or configuration.) Tj
+T* () Tj
+T* (Have you recently made any changes to your websites or noticed any error messages) Tj
+T* (in your cPanel logs?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 239.4451181102361943 Td
+(You at 10:45 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 215.2718897637795408 Td
+(My hosting exceeded disk quota earlier. I’ve freed space now, but my sites are still) Tj
+T* (timing out. Please restart Apache/MySQL on my hosting account.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 156.825433070866211 Td
+(AI Assistant at 10:45 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 132.6522047244094438 Td
+(I understand - your hosting exceeded disk quota and even though you've freed up) Tj
+T* (space, your sites are still timing out.) Tj
+T* () Tj
+T* (Unfortunately, I can't directly restart Apache/MySQL services on your account. Since) Tj
+T* (you've already addressed the disk quota issue, the services might need a manual) Tj
+T* (restart by GoDaddy support.) Tj
+T* () Tj
+T* (Would you like me to transfer you to a technical specialist who can help restart these) Tj
+T* (services for you?) Tj
+ET
+endstream
+endobj
+7 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 8 0 R
+>>
+endobj
+8 0 obj
+<<
+/Length 3061
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 10:46 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(yes) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(AI Assistant at 10:46 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(I'll transfer you to a specialist who can help restart Apache/MySQL services on your) Tj
+T* (hosting account.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 664.4041732283463944 Td
+(System at 10:46 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 640.2309448818897408 Td
+(AI Assistant has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(System at 10:46 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 573.7112598425196666 Td
+(Transferring to a guide…) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 531.3648031496063595 Td
+(System at 10:46 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 507.1915748031496491 Td
+(Your estimated wait time is less than a minute.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 464.8451181102362284 Td
+(System at 10:46 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 440.6718897637795749 Td
+(Imtiyaz has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 398.3254330708661541 Td
+(You at 10:46 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 374.1522047244095006 Td
+(My hosting exceeded disk quota earlier. I’ve freed space now, but my sites are still) Tj
+T* (timing out. Please restart Apache/MySQL on my hosting account.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 315.705748031496114 Td
+(Imtiyaz at 10:47 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 291.5325196850394605 Td
+(Hey! Thank you for reaching out to us today. ) Tj
+T* () Tj
+T* (May i know are you getting issues with domains ?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 216.9860629921261079 Td
+(You at 10:49 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 192.8128346456694544 Td
+(actually i do not know that if the problem is in domain or in anywhere else. i came to) Tj
+T* (know that my site was can't be reached earlier and i checked in cpanel and it said) Tj
+T* (database and disk usage issue. so i cleared some files and error log files and old) Tj
+T* (backups. now i want you to restart the server) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 102.1663779527560791 Td
+(Imtiyaz at 10:51 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 77.9931496062994256 Td
+(Noted! Could you please share the exact website issues along with a screenshot of the) Tj
+T* (error you're seeing? Additionally, I’d like to know which hosting plan you're currently) Tj
+T* (using. :\)) Tj
+ET
+endstream
+endobj
+9 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 10 0 R
+>>
+endobj
+10 0 obj
+<<
+/Length 2901
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 10:52 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(Grow - Web Hosting Plus \(AutoSSL\) - 3 months) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(You at 10:53 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(You at 10:53 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 656.3309448818897636 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 613.9844881889763428 Td
+(You at 10:54 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 589.8112598425196893 Td
+(do u need any other details about our issues?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 547.4648031496062686 Td
+(Imtiyaz at 10:54 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 523.291574803149615 Td
+(Thanks for sharing the screenshot with. Let me check this first on my end to assist you) Tj
+T* (in the best possible way. Could you please share your customer number of your) Tj
+T* (GoDaddy account to validate it ?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 448.7451181102362625 Td
+(You at 10:55 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 424.571889763779609 Td
+(Customer #: 25593568) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 382.2254330708661882 Td
+(You at 10:56 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 358.0522047244095347 Td
+(do u need pin?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 315.705748031496114 Td
+(Imtiyaz at 10:56 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 291.5325196850394605 Td
+(We have sent a one-time code to your registered email address or phone number.) Tj
+T* (Could you please check and share that one time code to validate the account ? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 233.086062992126017 Td
+(You at 10:57 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 208.9128346456693635 Td
+(867558) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 166.5663779527559427 Td
+(Imtiyaz at 10:57 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 142.3931496062992892 Td
+( Thank you for sharing the valid details. I really appreciate your help with validation of) Tj
+T* (account. We have successfully validated the account. Could you please allow me a) Tj
+T* (moment to review your account and to help you out ?) Tj
+T* () Tj
+T* () Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 35.6466929133858912 Td
+(You at 10:58 am, 27 October) Tj
+ET
+endstream
+endobj
+11 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 12 0 R
+>>
+endobj
+12 0 obj
+<<
+/Length 3035
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(yes please. we are in hurry) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 771.1970866141732586 Td
+(Imtiyaz at 11:01 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(Kindly check the attached screenshots the websites are now working fine. If you're still) Tj
+T* (experiencing issues, please try switching your mobile network's ISP and clearing your) Tj
+T* (browser's cache and history f your browser and tehn try again.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 672.4774015748031388 Td
+(Imtiyaz at 11:01 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 648.3041732283463716 Td
+(Screenshot 2025-10-27 105922.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 605.9577165354330646 Td
+(Imtiyaz at 11:02 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 581.784488188976411 Td
+(Kindly check this website as well. :\)) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 539.4380314960629903 Td
+(Imtiyaz at 11:02 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 515.2648031496063368 Td
+(Screenshot 2025-10-27 105930.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 472.9183464566929729 Td
+(System at 11:03 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 448.7451181102362625 Td
+(Imtiyaz has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 406.3986614173228986 Td
+(System at 11:03 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 382.2254330708661882 Td
+(Looks like you may have stepped away. No problem, let us know when you are ready) Tj
+T* (to get started and we'll be here to help when you respond.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 323.7789763779528585 Td
+(You at 11:03 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 299.6057480314960912 Td
+(thank you for the screenshot. pl) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 257.2592913385826705 Td
+(System at 11:03 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 233.086062992126017 Td
+(One moment, connecting you to a guide...) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 190.7396062992125962 Td
+(You at 11:03 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 166.5663779527559427 Td
+(wait) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 124.219921259842522 Td
+(System at 11:03 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 100.0466929133857548 Td
+(Vaishnavi has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 57.7002362204724477 Td
+(You at 11:03 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 33.5270078740157942 Td
+(can you explain this switching your mobile network's ISP) Tj
+ET
+endstream
+endobj
+13 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 14 0 R
+>>
+endobj
+14 0 obj
+<<
+/Length 3028
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 11:04 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(sites are not opening from our sidew) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(Vaishnavi at 11:04 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(Thanks for responding. As you have got connected again I am your new guide I will be) Tj
+T* (assisting you further, please allow me a moment to go through this conversation.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 664.4041732283463944 Td
+(You at 11:04 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 640.2309448818897408 Td
+(please go ahed) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(You at 11:06 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 573.7112598425196666 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 531.3648031496063595 Td
+(You at 11:07 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 507.1915748031496491 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 464.8451181102362284 Td
+(You at 11:08 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 440.6718897637795749 Td
+(have you gone through our issue?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 398.3254330708661541 Td
+(You at 11:09 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 374.1522047244095006 Td
+(can you explain this? what do u mean by saying switching your mobile network's ISP?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 331.8057480314960799 Td
+(Vaishnavi at 11:09 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 307.6325196850393695 Td
+(So please use mobile data to check the website.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 265.2860629921259488 Td
+(You at 11:10 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 241.1128346456692952 Td
+(we checked that too. it does not opening) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 198.7663779527558745 Td
+(You at 11:10 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 174.593149606299221 Td
+(and also we tried to open the sites from our staff mobiles too. it still does not opening) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 132.2466929133858002 Td
+(Vaishnavi at 11:11 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 108.073464566929033 Td
+( Can you please help me with the domain name? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 65.727007874015726 Td
+(Vaishnavi at 11:11 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 41.5537795275590724 Td
+(Let me check from my end again.) Tj
+ET
+endstream
+endobj
+15 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 16 0 R
+>>
+endobj
+16 0 obj
+<<
+/Length 2773
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 11:12 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(worldtamilacademy.com) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(You at 11:12 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(kooracademy.com) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(You at 11:13 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 656.3309448818897636 Td
+(can u open those sites?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 613.9844881889763428 Td
+(Vaishnavi at 11:14 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 589.8112598425196893 Td
+(Yes i can open the 2 sites from my end.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 547.4648031496062686 Td
+(You at 11:15 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 523.291574803149615 Td
+(what might be issue from my end?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 480.9451181102362511 Td
+(You at 11:16 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 456.7718897637795408 Td
+(still we cant open the sites) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 414.42543307086612 Td
+(Vaishnavi at 11:16 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 390.2522047244094665 Td
+(I can see your 2 sites are live from my end.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 347.9057480314960458 Td
+(Vaishnavi at 11:17 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 323.7325196850393922 Td
+(Are you trying to access the website in any office environment ?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 281.3860629921259715 Td
+(You at 11:17 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 257.212834645669318 Td
+(yes) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 214.8663779527558972 Td
+(You at 11:21 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 190.69314960629913 Td
+(is that the issue?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 148.346692913385823 Td
+(You at 11:23 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 124.1734645669290558 Td
+(heloo) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 81.827007874015635 Td
+(Vaishnavi at 11:23 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 57.6537795275589815 Td
+(Please check with another INTERNET SERVICE PROVIDER and check once.) Tj
+ET
+endstream
+endobj
+17 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 18 0 R
+>>
+endobj
+18 0 obj
+<<
+/Length 2930
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 11:25 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(ok) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(Vaishnavi at 11:26 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(Yes please.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(You at 11:29 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 656.3309448818897636 Td
+(still not opening in other ISP) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 613.9844881889763428 Td
+(Vaishnavi at 11:30 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 589.8112598425196893 Td
+(Clear Cache and Cookies: Please clear your browser's cache and cookies. Sometimes,) Tj
+T* (stored data can cause the system to not recognize recent changes. Try a Different) Tj
+T* (Browser or Incognito Mode:  attempt to sign in using a different browser or an) Tj
+T* (incognito/private window. This can help bypass any local storage issues that might be) Tj
+T* (causing the problem.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 483.0648031496062913 Td
+(You at 11:32 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 458.8915748031495809 Td
+(Already tried incognito its not open) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 416.545118110236217 Td
+(Vaishnavi at 11:35 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 392.3718897637795067 Td
+(I request you to try in any other device which is not interlinked with your office) Tj
+T* (environment.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 333.92543307086612 Td
+(System at 11:42 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 309.7522047244094665 Td
+(Vaishnavi has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 267.4057480314960458 Td
+(System at 11:42 am, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 243.2325196850393922 Td
+(Looks like you may have stepped away. No problem, let us know when you are ready) Tj
+T* (to get started and we'll be here to help when you respond.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 184.7860629921259488 Td
+(System at 03:43 pm, 27 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 160.6128346456692952 Td
+(Chat ended.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 118.2663779527558745 Td
+(System at 08:48 am, 28 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 94.093149606299221 Td
+(VENKATESH RADHAKRISHNAN has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 51.7466929133859139 Td
+(System at 08:48 am, 28 October) Tj
+ET
+endstream
+endobj
+19 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 20 0 R
+>>
+endobj
+20 0 obj
+<<
+/Length 3179
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(GoDaddy does not accept or ask for payment data over chat.  Do not include any) Tj
+T* (payment card information or payment details in this chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 755.0970866141732358 Td
+(System at 08:48 am, 28 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 730.9238582677164686 Td
+(AI Assistant has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 688.5774015748031616 Td
+(AI Assistant at 08:48 am, 28 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 664.4041732283463944 Td
+(Hi, this is our virtual assistant!  Tell us how we can help.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 622.0577165354329736 Td
+(System at 12:48 pm, 28 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(Oops, something went wrong. Let's get you to someone who can help.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 555.538031496063013 Td
+(System at 12:48 pm, 28 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 531.3648031496063595 Td
+(AI Assistant has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 489.0183464566929388 Td
+(System at 12:48 pm, 28 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 464.8451181102362284 Td
+(In order to get you to the right team - are you here for sales, billing, or account support?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 422.4986614173228645 Td
+(System at 01:03 pm, 28 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 398.3254330708661541 Td
+(This form has timed out due to inactivity, and the chat will now close. Please start a) Tj
+T* (new chat if you still need help.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 339.8789763779527675 Td
+(System at 01:05 pm, 28 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 315.705748031496114 Td
+(Chat ended.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 273.3592913385826932 Td
+(System at 07:02 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 249.1860629921260397 Td
+(VENKATESH RADHAKRISHNAN has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 206.839606299212619 Td
+(System at 07:03 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 182.6663779527559655 Td
+(GoDaddy does not accept or ask for payment data over chat.  Do not include any) Tj
+T* (payment card information or payment details in this chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 124.219921259842522 Td
+(System at 07:03 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 100.0466929133857548 Td
+(AI Assistant has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 57.7002362204724477 Td
+(AI Assistant at 07:03 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 33.5270078740157942 Td
+(Hi, this is our virtual assistant!  Tell us how we can help.) Tj
+ET
+endstream
+endobj
+21 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 22 0 R
+>>
+endobj
+22 0 obj
+<<
+/Length 2896
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 07:03 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(Hi) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(AI Assistant at 07:03 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(Hi VENKATESH, I'm GoDaddy's AI Assistant. How can I help you today with your) Tj
+T* (GoDaddy products or services?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 664.4041732283463944 Td
+(You at 07:03 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 640.2309448818897408 Td
+(I want to chat with agent) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(AI Assistant at 07:04 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 573.7112598425196666 Td
+(I'll connect you with a human agent right away.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 531.3648031496063595 Td
+(System at 07:04 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 507.1915748031496491 Td
+(AI Assistant has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 464.8451181102362284 Td
+(System at 07:04 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 440.6718897637795749 Td
+(Transferring to a guide…) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 398.3254330708661541 Td
+(System at 07:04 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 374.1522047244095006 Td
+(Your estimated wait time is less than a minute.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 331.8057480314960799 Td
+(System at 07:04 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 307.6325196850393695 Td
+(Mahesh Chandra has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 265.2860629921259488 Td
+(Mahesh Chandra at 07:05 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 241.1128346456692952 Td
+(Hi there, I hope you are doing great. How may I help you today? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 198.7663779527558745 Td
+(You at 07:05 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 174.593149606299221 Td
+(My sites are not working) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 132.2466929133858002 Td
+(You at 07:05 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 108.073464566929033 Td
+(In drobonics.com all sites) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 65.727007874015726 Td
+(You at 07:05 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 41.5537795275590724 Td
+(worldtamilacademy.com) Tj
+ET
+endstream
+endobj
+23 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 24 0 R
+>>
+endobj
+24 0 obj
+<<
+/Length 2933
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 07:05 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(kooracademy.com) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(Mahesh Chandra at 07:06 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(May i please know from when you are facing this issue ?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(You at 07:06 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 656.3309448818897636 Td
+(already we have raised a complaint regarding this 2 days before. and you) Tj
+T* (acknowledged this issues because of your end. after raised a complaint 24 hours) Tj
+T* (solved that issues. now again same issue) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 581.784488188976411 Td
+(You at 07:07 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 557.6112598425196438 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 515.2648031496062231 Td
+(You at 07:07 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 491.0915748031496264 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 448.7451181102362057 Td
+(Mahesh Chandra at 07:09 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 424.5718897637795521 Td
+(I understand how frustrating it must be to experience the same issue again after it was) Tj
+T* (previously resolved. I'm really sorry for the inconvenience this is causing you. Let's) Tj
+T* (work together to get this sorted out as quickly as possible. I'm here to help and will do) Tj
+T* (my best to ensure a lasting solution for your websites.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 333.92543307086612 Td
+(You at 07:10 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 309.7522047244094665 Td
+(ok) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 267.4057480314960458 Td
+(Mahesh Chandra at 07:11 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 243.2325196850393922 Td
+( Could you please allow me 3-5 minutes to check with my tools and resources in order) Tj
+T* (to provide you the best possible resolution? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 184.7860629921259488 Td
+(You at 07:12 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 160.6128346456692952 Td
+(ok) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 118.2663779527558745 Td
+(You at 07:17 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 94.093149606299221 Td
+(yes) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 51.7466929133859139 Td
+(Mahesh Chandra at 07:17 am, 31 October) Tj
+ET
+endstream
+endobj
+25 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 26 0 R
+>>
+endobj
+26 0 obj
+<<
+/Length 2891
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(Iam checking the IP  addresees of your websites could you please stay connected . it's) Tj
+T* (taking more time please stay connected .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 755.0970866141732358 Td
+(You at 07:17 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 730.9238582677164686 Td
+(ok) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 688.5774015748031616 Td
+(Mahesh Chandra at 07:19 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 664.4041732283463944 Td
+(https://worldtamilacademy.com/) Tj
+T* (could you please check  your site is running .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 605.9577165354330646 Td
+(You at 07:20 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 581.784488188976411 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 539.4380314960629903 Td
+(You at 07:20 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 515.2648031496063368 Td
+(Still not working) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 472.9183464566929729 Td
+(Mahesh Chandra at 07:20 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 448.7451181102362625 Td
+(https://kooracademyPlease access the below link . your site is running fine .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 406.3986614173228986 Td
+(You at 07:21 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 382.2254330708661882 Td
+(Not working) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 339.8789763779527675 Td
+(Mahesh Chandra at 07:21 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 315.705748031496114 Td
+(I request you to please clear the cache cookies and try once again .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 273.3592913385826932 Td
+(You at 07:21 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 249.1860629921260397 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 206.839606299212619 Td
+(You at 07:21 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 182.6663779527559655 Td
+(tried both sites in incognito mode) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 140.3199212598425447 Td
+(You at 07:21 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 116.1466929133857775 Td
+(same result. not working) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 73.8002362204724704 Td
+(Mahesh Chandra at 07:22 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 49.6270078740157032 Td
+(I request you to please try it from incognito and let me know if you face any issues .) Tj
+ET
+endstream
+endobj
+27 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 28 0 R
+>>
+endobj
+28 0 obj
+<<
+/Length 2907
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 07:22 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(tried that method also) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(You at 07:23 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(Mahesh Chandra at 07:27 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 656.3309448818897636 Td
+(I please request you to clear the cache cookies and try it from incognito window . ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 613.9844881889763428 Td
+(You at 07:29 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 589.8112598425196893 Td
+(checking. but still same issue) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 547.4648031496062686 Td
+(Mahesh Chandra at 07:29 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 523.291574803149615 Td
+(Could you please share me screenshot of the incognito window .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 480.9451181102362511 Td
+(You at 07:29 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 456.7718897637795408 Td
+(and tried in different ISP too) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 414.42543307086612 Td
+(Mahesh Chandra at 07:30 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 390.2522047244094665 Td
+(Could you please share me screenshot of the incognito window .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 347.9057480314960458 Td
+(You at 07:31 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 323.7325196850393922 Td
+(shared image.jpeg) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 281.3860629921259715 Td
+(You at 07:32 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 257.212834645669318 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 214.8663779527558972 Td
+(Mahesh Chandra at 07:34 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 190.69314960629913 Td
+(Thank you for sharing the screenshot . i will check with my team to help you with the) Tj
+T* (best possible resolution . please stay connected .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 132.2466929133858002 Td
+(You at 07:34 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 108.073464566929033 Td
+(ok) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 65.727007874015726 Td
+(You at 07:40 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 41.5537795275590724 Td
+(yes) Tj
+ET
+endstream
+endobj
+29 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 30 0 R
+>>
+endobj
+30 0 obj
+<<
+/Length 2978
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(Mahesh Chandra at 07:41 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(I request you to please  try it from different browser and different Internet Service) Tj
+T* (Provider provider . could you please try and let me know if you face any issues .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 730.9238582677164686 Td
+(You at 07:45 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 706.7506299212598151 Td
+(checking) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 664.4041732283463944 Td
+(Mahesh Chandra at 07:47 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 640.2309448818897408 Td
+(Please Take your time , we are connected . ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(You at 07:49 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 573.7112598425196666 Td
+(shared image \(1\).jpeg) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 531.3648031496063595 Td
+(You at 07:49 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 507.1915748031496491 Td
+(tried different ISP, different browser, different country, tried from US also, and all in) Tj
+T* (incognito mode) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 448.7451181102362625 Td
+(Mahesh Chandra at 07:51 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 424.571889763779609 Td
+(Please stay connected iam checking .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 382.2254330708661882 Td
+(You at 07:51 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 358.0522047244095347 Td
+(ok) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 315.705748031496114 Td
+(You at 07:51 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 291.5325196850394605 Td
+(Image \(2\).jpeg) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 249.1860629921260397 Td
+(Mahesh Chandra at 07:57 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 225.0128346456693862 Td
+(I request you to please check in geopeeker.com . it will work as per geographical) Tj
+T* (locations . you can change the region as per details provided in the geopeeker.com .) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 166.5663779527559427 Td
+(System at 08:02 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 142.3931496062992892 Td
+(Mahesh Chandra has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 100.0466929133859821 Td
+(You at 08:05 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 75.8734645669292149 Td
+(yes) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 33.5270078740159079 Td
+(System at 08:05 am, 31 October) Tj
+ET
+endstream
+endobj
+31 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 32 0 R
+>>
+endobj
+32 0 obj
+<<
+/Length 3387
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(One moment, connecting you to a guide...) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 771.1970866141732586 Td
+(System at 08:05 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(Tharun has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 704.6774015748030706 Td
+(Tharun at 08:07 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(Greeting of the day from GoDaddy, Hi there, Hope you are doing well, How may I help) Tj
+T* (you today? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 622.0577165354329736 Td
+(You at 08:09 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(please check previous conversation) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 555.538031496063013 Td
+(Tharun at 08:14 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 531.3648031496063595 Td
+(https://worldtamilacademy.com/) Tj
+T* () Tj
+T* (I am really sorry to see this. We would request to kindly clear once your browser) Tj
+T* (history, cache, and cookies. Then try to access your website in a New Incognito) Tj
+T* (Window/Private browser. I will stay connected on chat for your help. Kindly confirm with) Tj
+T* (me if is it working or not. ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 408.5183464566929388 Td
+(You at 08:14 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 384.3451181102362284 Td
+(ok) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 341.9986614173228645 Td
+(You at 08:15 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 317.825433070866211 Td
+(not working) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 275.4789763779527902 Td
+(Tharun at 08:19 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 251.305748031496023 Td
+(please try to use different Internet Service Provider and clear your caches as it was) Tj
+T* (working from our end!) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 192.8592913385826932 Td
+(You at 08:20 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 168.6860629921260397 Td
+(Noi Sir. It's not working in 4 different  ISP, different country \(India & USA\), different) Tj
+T* (browser \(Chrome & Firefox\), Different Device and al tried in incognito mode.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 110.2396062992125962 Td
+(Tharun at 08:22 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 86.0663779527559427 Td
+(As i see that your website it about The World Tamil Academy, stands as a dedicated) Tj
+T* (centre for Tamil language education and cultural enrichment. We specialize in providing) Tj
+T* (focused One-on-One classes tailored to children, nurturing their abilities in Reading,) Tj
+T* (Writing, and Speaking Tamil. With experienced instructors and a supportive learning) Tj
+T* (environment, the academy is committed to fostering a deep appreciation for the rich) Tj
+T* (heritage of the Tamil language, serving as a valuable resource for young learners) Tj
+T* (seeking to connect with their linguistic and cultural roots.) Tj
+ET
+endstream
+endobj
+33 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 34 0 R
+>>
+endobj
+34 0 obj
+<<
+/Length 2937
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(You at 08:23 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(yes. but as per my statement already provided all screenshots regarding that) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(You at 08:23 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(it's not working) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(You at 08:23 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 656.3309448818897636 Td
+(2 days before same issue happened) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 613.9844881889763428 Td
+(You at 08:24 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 589.8112598425196893 Td
+(and it's resolved by you end) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 547.4648031496062686 Td
+(You at 08:24 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 523.291574803149615 Td
+(but now its happening again) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 480.9451181102362511 Td
+(Tharun at 08:24 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 456.7718897637795408 Td
+(Could you please send us the INTERNET SERVICE PROVIDER that you are and IP) Tj
+T* (address that you are using from your end?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 398.3254330708661541 Td
+(You at 08:25 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 374.1522047244095006 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 331.8057480314960799 Td
+(You at 08:30 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 307.6325196850393695 Td
+(yes) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 265.2860629921259488 Td
+(Tharun at 08:33 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 241.1128346456692952 Td
+(please try to restart your wifi and  system and try to check if there is an issue with your) Tj
+T* (website then how come it will work from our end!) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 182.6663779527559655 Td
+(You at 08:34 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 158.4931496062991982 Td
+(2 days before also you said same statement. that means it works from your end. but) Tj
+T* (not worked in rest of others) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 100.0466929133857548 Td
+(You at 08:34 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 75.8734645669291012 Td
+(after that fixed that issue from your end) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 33.5270078740157942 Td
+(Tharun at 08:37 am, 31 October) Tj
+ET
+endstream
+endobj
+35 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 36 0 R
+>>
+endobj
+36 0 obj
+<<
+/Length 2849
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(I need some additional information to solve this issue. It would be a great help if you) Tj
+T* (could share the full page screenshot of that error with me. Is that okay? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 755.0970866141732358 Td
+(You at 08:37 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 730.9238582677164686 Td
+(ok) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 688.5774015748031616 Td
+(You at 08:38 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 664.4041732283463944 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 622.0577165354329736 Td
+(Tharun at 08:39 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(- please try to restart your wifi and system and try to check if there is an issue with your) Tj
+T* (website then how come it will work from our end and even it is working in my mobile) Tj
+T* (else) Tj
+T* () Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 507.2380314960629448 Td
+(You at 08:43 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 483.0648031496062913 Td
+(yes) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 440.7183464566928706 Td
+(You at 08:43 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 416.545118110236217 Td
+(can you reset DNS settings from your end?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 374.1986614173227963 Td
+(Tharun at 08:44 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 350.0254330708660859 Td
+(Could you please help me with the domain name? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 307.678976377952722 Td
+(You at 08:44 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 283.5057480314959548 Td
+(worldtamilacademy.com) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 241.1592913385826478 Td
+(Tharun at 08:45 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 216.9860629921258806 Td
+(https://www.godaddy.com/en-in/help/manage-dns-records-680?msockid=1b08b58488fc) Tj
+T* (6b3c3c21a3128cfc60ae) Tj
+T* () Tj
+T* (please check with the above link and try to add the DNS records Please check and) Tj
+T* (revert back to us once you have done following the article. ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 110.2396062992124826 Td
+(You at 08:47 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 86.066377952755829 Td
+(there is no option to simply reset DNS setting in one step right?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 43.7199212598424083 Td
+(Tharun at 08:48 am, 31 October) Tj
+ET
+endstream
+endobj
+37 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 38 0 R
+>>
+endobj
+38 0 obj
+<<
+/Length 3089
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(No it is not possible you need to re add it frpm your end if you want to add!) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 771.1970866141732586 Td
+(You at 08:48 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(but how to know that settings) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 704.6774015748030706 Td
+(You at 08:49 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(let me know is there any other option) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 638.15771653543311 Td
+(You at 08:49 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 613.9844881889763428 Td
+(please check with your backend team) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 571.6380314960629221 Td
+(You at 08:49 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 547.4648031496062686 Td
+(we are tried all possible ways to access our site. but nothing is works) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 505.1183464566929615 Td
+(Tharun at 08:50 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 480.9451181102362511 Td
+(As i already said you there is not option to reset the DNS you need to add it manually) Tj
+T* (from your end!) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 422.4986614173229214 Td
+(You at 08:50 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 398.3254330708662678 Td
+(that fine. but why this issue was happening. due to DNS or any other reason? how to) Tj
+T* (know) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 339.8789763779528812 Td
+(Tharun at 08:54 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 315.7057480314962277 Td
+(As it is cache issue from your end so please try to check with your Internet Service) Tj
+T* (Provider.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 257.2592913385827842 Td
+(System at 09:00 am, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 233.0860629921261307 Td
+(Tharun has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 190.7396062992127099 Td
+(System at 01:00 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 166.5663779527560564 Td
+(Chat ended.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 124.2199212598426357 Td
+(System at 02:12 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 100.0466929133859821 Td
+(VENKATESH RADHAKRISHNAN has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 57.7002362204725614 Td
+(System at 02:12 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 33.5270078740159079 Td
+(GoDaddy does not accept or ask for payment data over chat.  Do not include any) Tj
+T* (payment card information or payment details in this chat.) Tj
+ET
+endstream
+endobj
+39 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 40 0 R
+>>
+endobj
+40 0 obj
+<<
+/Length 2824
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(System at 02:12 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(AI Assistant has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(AI Assistant at 02:12 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(Hi, this is our virtual assistant!  Tell us how we can help.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(You at 02:13 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 656.3309448818897636 Td
+(Our IP 59.98.53.161 is being blocked by GoDaddy Website Firewall \(WAF\).) Tj
+T* (Block ID: XSS014) Tj
+T* (This is a false positive while uploading materials in admin panel.) Tj
+T* (Please whitelist our IP and allow access.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 565.6844881889762746 Td
+(AI Assistant at 02:13 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 541.5112598425196211 Td
+(Hi there! I'm GoDaddy's AI Assistant. I understand your IP address 59.98.53.161 is) Tj
+T* (being blocked by our Website Firewall \(WAF\) with Block ID XSS014, and you believe) Tj
+T* (it's a false positive.) Tj
+T* () Tj
+T* (Unfortunately, I don't have direct access to modify firewall settings or whitelist IPs. This) Tj
+T* (requires human assistance from our security team.) Tj
+T* () Tj
+T* (Would you like me to connect you with a support specialist who can help with this WAF) Tj
+T* (issue?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 370.3648031496062458 Td
+(You at 02:13 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 346.1915748031495923 Td
+(image \(9\).png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 303.8451181102361716 Td
+(You at 02:13 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 279.671889763779518 Td
+(yes) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 237.3254330708660973 Td
+(AI Assistant at 02:13 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 213.1522047244094438 Td
+(Connecting you with a specialist who can help whitelist your IP address from our) Tj
+T* (Website Firewall.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 154.7057480314960003 Td
+(System at 02:13 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 130.5325196850393468 Td
+(AI Assistant has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 88.186062992125926 Td
+(System at 02:14 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 64.0128346456692725 Td
+(Transferring to a guide…) Tj
+ET
+endstream
+endobj
+41 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 42 0 R
+>>
+endobj
+42 0 obj
+<<
+/Length 2819
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(System at 02:14 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(Your estimated wait time is less than a minute.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(System at 02:14 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 722.8506299212598378 Td
+(Pooja has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(Pooja at 02:14 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 656.3309448818897636 Td
+(Hi there, I hope you are doing great. How may I help you today? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 613.9844881889763428 Td
+(You at 02:14 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 589.8112598425196893 Td
+(Our IP 59.98.53.161 is being blocked by GoDaddy Website Firewall \(WAF\).) Tj
+T* (Block ID: XSS014) Tj
+T* (This is a false positive while uploading materials in admin panel.) Tj
+T* (Please whitelist our IP and allow access.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 499.164803149606314 Td
+(You at 02:14 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 474.9915748031496605 Td
+(image \(9\).png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 432.6451181102362398 Td
+(Pooja at 02:15 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 408.4718897637795862 Td
+( Could you please allow me 3-5 minutes to check with my tools and resources in order) Tj
+T* (to provide you the best possible resolution? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 350.0254330708661996 Td
+(You at 02:15 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 325.8522047244094892 Td
+(okay) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 283.5057480314960685 Td
+(Pooja at 02:18 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 259.332519685039415 Td
+(https://www.godaddy.com/help/allow-or-block-website-access-27422) Tj
+T* () Tj
+T* (Please go through the link and follow the steps accordingly.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 184.7860629921260625 Td
+(System at 02:25 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 160.6128346456694089 Td
+(Pooja has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 118.2663779527559882 Td
+(System at 06:25 pm, 31 October) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 94.093149606299221 Td
+(Chat ended.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 51.7466929133859139 Td
+(System at 06:25 pm, 31 October) Tj
+ET
+endstream
+endobj
+43 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 44 0 R
+>>
+endobj
+44 0 obj
+<<
+/Length 3161
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(Chat ended.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 771.1970866141732586 Td
+(System at 10:19 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(Arunkumar Rengasamy has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 704.6774015748030706 Td
+(System at 10:19 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(GoDaddy does not accept or ask for payment data over chat.  Do not include any) Tj
+T* (payment card information or payment details in this chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 622.0577165354329736 Td
+(System at 10:19 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 597.8844881889763201 Td
+(AI Assistant has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 555.538031496063013 Td
+(AI Assistant at 10:19 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 531.3648031496063595 Td
+(Hi, this is our virtual assistant!  Tell us how we can help.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 489.0183464566929388 Td
+(You at 10:19 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 464.8451181102362284 Td
+(My website's firewall is blocking legitimate file uploads for all my users. The Block ID is) Tj
+T* (SQLi17. This is a 'false positive' and is preventing my teachers from uploading) Tj
+T* (materials. Please investigate this specific rule \(SQLi17\) and create a permanent) Tj
+T* (exception for my website so that it no longer blocks these legitimate uploads.) Tj
+T* (Whitelisting individual IPs is not a solution for me as I have many users.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 358.0986614173228872 Td
+(AI Assistant at 10:19 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 333.9254330708662337 Td
+(Hi VENKATESH! I'm GoDaddy's AI Assistant.) Tj
+T* () Tj
+T* (I understand you're experiencing issues with your website's firewall blocking legitimate) Tj
+T* (file uploads with a Block ID of SQLi17. This appears to be a false positive that's) Tj
+T* (affecting your teachers.) Tj
+T* () Tj
+T* (Could you tell me which specific website security product you're using with GoDaddy) Tj
+T* (\(Website Security, Web Application Firewall, etc.\)?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 178.8789763779528812 Td
+(You at 10:20 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 154.7057480314962277 Td
+(i want u to connect me to the human support) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 112.3592913385828069 Td
+(AI Assistant at 10:20 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 88.1860629921260397 Td
+(I'll connect you with a human support specialist right away who can help with your) Tj
+T* (website firewall issue.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 29.7396062992128236 Td
+(System at 10:20 am, 1 November) Tj
+ET
+endstream
+endobj
+45 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 46 0 R
+>>
+endobj
+46 0 obj
+<<
+/Length 3050
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(AI Assistant has left the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 771.1970866141732586 Td
+(System at 10:20 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 747.0238582677164914 Td
+(Transferring to a guide…) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 704.6774015748030706 Td
+(System at 10:20 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 680.5041732283464171 Td
+(Your estimated wait time is less than a minute.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 638.15771653543311 Td
+(System at 10:20 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 613.9844881889763428 Td
+(Sai Rithima has joined the chat.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 571.6380314960629221 Td
+(You at 10:20 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 547.4648031496062686 Td
+(My website's firewall is blocking legitimate file uploads for all my users. The Block ID is) Tj
+T* (SQLi17. This is a 'false positive' and is preventing my teachers from uploading) Tj
+T* (materials. Please investigate this specific rule \(SQLi17\) and create a permanent) Tj
+T* (exception for my website so that it no longer blocks these legitimate uploads.) Tj
+T* (Whitelisting individual IPs is not a solution for me as I have many users.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 440.7183464566928706 Td
+(Sai Rithima at 10:23 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 416.545118110236217 Td
+(Hi there, I hope you are doing great. Could you please allow me 2-3 minutes while I) Tj
+T* (check with your account and let you know what is the issue causing.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 358.0986614173228304 Td
+(You at 10:23 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 333.92543307086612 Td
+(ok i will wait ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 291.5789763779526993 Td
+(You at 10:23 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 267.4057480314960458 Td
+(get back to me as soon as possible) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 225.059291338582625 Td
+(You at 10:24 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 200.8860629921259715 Td
+(dont quit the chat) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 158.5396062992125508 Td
+(Sai Rithima at 10:24 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 134.3663779527558972 Td
+(Sure,please allow me 3-5 minutes to check with my tools and resources in order to) Tj
+T* (provide you the best possible resolution? ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 75.9199212598425675 Td
+(You at 10:24 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 51.7466929133859139 Td
+(sure) Tj
+ET
+endstream
+endobj
+47 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 48 0 R
+>>
+endobj
+48 0 obj
+<<
+/Length 2874
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(Sai Rithima at 10:27 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 789.3703149606299121 Td
+(https://supportx.sucuri.net/support/new-support-ticket/) Tj
+T* () Tj
+T* (Please raise a ticket here and and they will reach you out.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 714.8238582677165596 Td
+(You at 10:28 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 690.6506299212597924 Td
+(403 forbidden ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 648.3041732283463716 Td
+(You at 10:28 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 624.1309448818897181 Td
+(image.png) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 581.784488188976411 Td
+(Sai Rithima at 10:29 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 557.6112598425197575 Td
+(Do not worry I will help you with steps.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 515.2648031496063368 Td
+(Sai Rithima at 10:31 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 491.0915748031496832 Td
+(Please go to your products page > go to website security and backup> click on manage) Tj
+T* (> top right corner you will able to see request support. then you will able to see the) Tj
+T* (page, please raise a ticket there.) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 416.5451181102362739 Td
+(You at 10:33 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 392.3718897637796204 Td
+(its forbidden there too) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 350.0254330708661996 Td
+(You at 10:33 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 325.8522047244094892 Td
+(is it due to that we use delegate access?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 283.5057480314960685 Td
+(You at 10:35 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 259.332519685039415 Td
+(why can't you resolve the issue from here?) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 216.9860629921259942 Td
+(Sai Rithima at 10:37 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 192.8128346456693407 Td
+(Unfortunetly we are not trained technically. this has to be done from the customer end it) Tj
+T* (self. ) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 134.3663779527558972 Td
+(You at 10:39 am, 1 November) Tj
+ET
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 110.19314960629913 Td
+(i dont understand. if u are not in technical support then change our support into) Tj
+T* (technical personality) Tj
+ET
+BT
+/F1 10 Tf
+11.5 TL
+0 g
+28.3464566929133888 51.7466929133856866 Td
+(You at 10:39 am, 1 November) Tj
+ET
+endstream
+endobj
+49 0 obj
+<</Type /Page
+/Parent 1 0 R
+/Resources 2 0 R
+/MediaBox [0 0 595.2799999999999727 841.8899999999999864]
+/Contents 50 0 R
+>>
+endobj
+50 0 obj
+<<
+/Length 160
+>>
+stream
+0.5670000000000001 w
+0 G
+BT
+/F1 14 Tf
+16.0999999999999979 TL
+0 g
+28.3464566929133888 813.5435433070865656 Td
+(how can it be done by customer end itself? ) Tj
+ET
+endstream
+endobj
+1 0 obj
+<</Type /Pages
+/Kids [3 0 R 5 0 R 7 0 R 9 0 R 11 0 R 13 0 R 15 0 R 17 0 R 19 0 R 21 0 R 23 0 R 25 0 R 27 0 R 29 0 R 31 0 R 33 0 R 35 0 R 37 0 R 39 0 R 41 0 R 43 0 R 45 0 R 47 0 R 49 0 R ]
+/Count 24
+>>
+endobj
+51 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+52 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+53 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+54 0 obj
+<<
+/Type /Font
+/BaseFont /Helvetica-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+55 0 obj
+<<
+/Type /Font
+/BaseFont /Courier
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+56 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+57 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-Oblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+58 0 obj
+<<
+/Type /Font
+/BaseFont /Courier-BoldOblique
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+59 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Roman
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+60 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Bold
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+61 0 obj
+<<
+/Type /Font
+/BaseFont /Times-Italic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+62 0 obj
+<<
+/Type /Font
+/BaseFont /Times-BoldItalic
+/Subtype /Type1
+/Encoding /WinAnsiEncoding
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+63 0 obj
+<<
+/Type /Font
+/BaseFont /ZapfDingbats
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+64 0 obj
+<<
+/Type /Font
+/BaseFont /Symbol
+/Subtype /Type1
+/FirstChar 32
+/LastChar 255
+>>
+endobj
+2 0 obj
+<<
+/ProcSet [/PDF /Text /ImageB /ImageC /ImageI]
+/Font <<
+/F1 51 0 R
+/F2 52 0 R
+/F3 53 0 R
+/F4 54 0 R
+/F5 55 0 R
+/F6 56 0 R
+/F7 57 0 R
+/F8 58 0 R
+/F9 59 0 R
+/F10 60 0 R
+/F11 61 0 R
+/F12 62 0 R
+/F13 63 0 R
+/F14 64 0 R
+>>
+/XObject <<
+>>
+>>
+endobj
+65 0 obj
+<<
+/Producer (jsPDF 2.5.2)
+/CreationDate (D:20251101104033+05'30')
+>>
+endobj
+66 0 obj
+<<
+/Type /Catalog
+/Pages 1 0 R
+/OpenAction [3 0 R /FitH null]
+/PageLayout /OneColumn
+>>
+endobj
+xref
+0 67
+0000000000 65535 f 
+0000073647 00000 n 
+0000075628 00000 n 
+0000000015 00000 n 
+0000000152 00000 n 
+0000003462 00000 n 
+0000003599 00000 n 
+0000006766 00000 n 
+0000006903 00000 n 
+0000010016 00000 n 
+0000010154 00000 n 
+0000013108 00000 n 
+0000013247 00000 n 
+0000016335 00000 n 
+0000016474 00000 n 
+0000019555 00000 n 
+0000019694 00000 n 
+0000022520 00000 n 
+0000022659 00000 n 
+0000025642 00000 n 
+0000025781 00000 n 
+0000029013 00000 n 
+0000029152 00000 n 
+0000032101 00000 n 
+0000032240 00000 n 
+0000035226 00000 n 
+0000035365 00000 n 
+0000038309 00000 n 
+0000038448 00000 n 
+0000041408 00000 n 
+0000041547 00000 n 
+0000044578 00000 n 
+0000044717 00000 n 
+0000048157 00000 n 
+0000048296 00000 n 
+0000051286 00000 n 
+0000051425 00000 n 
+0000054327 00000 n 
+0000054466 00000 n 
+0000057608 00000 n 
+0000057747 00000 n 
+0000060624 00000 n 
+0000060763 00000 n 
+0000063635 00000 n 
+0000063774 00000 n 
+0000066988 00000 n 
+0000067127 00000 n 
+0000070230 00000 n 
+0000070369 00000 n 
+0000073296 00000 n 
+0000073435 00000 n 
+0000073863 00000 n 
+0000073989 00000 n 
+0000074120 00000 n 
+0000074254 00000 n 
+0000074392 00000 n 
+0000074516 00000 n 
+0000074645 00000 n 
+0000074777 00000 n 
+0000074913 00000 n 
+0000075041 00000 n 
+0000075168 00000 n 
+0000075297 00000 n 
+0000075430 00000 n 
+0000075532 00000 n 
+0000075881 00000 n 
+0000075967 00000 n 
+trailer
+<<
+/Size 67
+/Root 66 0 R
+/Info 65 0 R
+/ID [ <4042BCAB283DECF15D82326A4C5175D7> <4042BCAB283DECF15D82326A4C5175D7> ]
+>>
+startxref
+76071
+%%EOF

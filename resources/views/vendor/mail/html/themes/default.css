@@ -1,0 +1,84 @@
+/*
+ * தனித்துவமான தீம்: Playful & Clean
+ */
+
+/* பொதுவான உடல் நடை */
+body {
+    background-color: #f9fafb !important; /* மிகவும் இலகுவான சாம்பல் நிறப் பின்னணி */
+    color: #333333 !important; /* அடர் நிற உரை */
+    font-family: 'Inter', sans-serif; /* நவீன எழுத்துரு */
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+/* மின்னஞ்சலின் முக்கிய உள்ளடக்கப் பெட்டி (Card Layout) */
+.wrapper {
+    background-color: #ffffff !important;
+    border-radius: 12px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.07);
+    overflow: hidden;
+}
+
+/* தலைப்பு மற்றும் பிற உரைகள் */
+h1, h2, h3 {
+    color: #222222 !important;
+    font-weight: 700;
+}
+p {
+    line-height: 1.6;
+    color: #555555 !important;
+}
+
+/* தலைப்புப் பகுதி (பிராண்ட் நிறத்தில்) */
+.header {
+    background-color: #4CAF50 !important; /* பிரகாசமான பச்சை */
+    padding: 25px;
+    text-align: center;
+}
+.header a {
+    color: #ffffff !important;
+    text-decoration: none;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* பட்டன்கள் (மஞ்சள் நிறத்தில், கவனத்தை ஈர்க்க) */
+.button-primary {
+    background-color: #FFC107 !important; /* பிரகாசமான மஞ்சள் */
+    border: none !important;
+    border-radius: 50px; /* வட்டமான பட்டன் */
+    color: #333333 !important; /* அடர் நிற உரை */
+    font-weight: bold;
+    padding: 12px 30px;
+    text-transform: uppercase;
+}
+
+/* பேனல் (தகவல் பெட்டி) */
+.panel {
+    background-color: #f0fff0 !important; /* மிக இலகுவான பச்சை */
+    border-left: 5px solid #4CAF50; /* பச்சை நிறக் கோடு */
+    border-radius: 8px;
+    padding: 15px;
+    margin-bottom: 20px;
+}
+
+/* இணைப்புகள் */
+a {
+    color: #4CAF50 !important; /* பச்சை நிறம் */
+    font-weight: 600;
+}
+
+/* கோடுகள் */
+hr {
+    border-color: #e2e8f0 !important;
+}
+
+/* ஃபுட்டர் பகுதி */
+.footer {
+    text-align: center;
+    color: #999999 !important;
+    font-size: 12px;
+}
+.footer a {
+    color: #999999 !important;
+}

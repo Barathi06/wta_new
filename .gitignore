@@ -1,0 +1,42 @@
+# Laravel & Composer
+/vendor/
+composer.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Node & build files
+/node_modules/
+/public/build/
+/public/hot/
+# /public/storage/
+
+# Storage & cache
+/storage/*.key
+/storage/pail
+/storage/logs/*
+/bootstrap/cache/*.php
+
+# PHPUnit
+/.phpunit.cache
+/.phpunit.result.cache
+
+# OS & Editor
+/.idea/
+/.vscode/
+/.fleet/
+/.zed/
+/.DS_Store
+Thumbs.db
+
+# Logs & debug
+npm-debug.log
+yarn-error.log
+
+# VM / Homestead
+Homestead.json
+Homestead.yaml
+auth.json
+.phpactor.json
