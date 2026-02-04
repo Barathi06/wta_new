@@ -1,0 +1,27 @@
+composer install
+cp .env.example .env
+php artisan key:generate
+
+
+php artisan migrate
+php artisan serve
+
+
+php artisan serve --host=192.168.50.11 --port=8000
+ 
+APP_URL=http://192.168.50.11:8000
+ 
+php artisan config:clear
+php artisan cache:clear
+  
+
+
+
+git clone https://github.com/Barathi06/wta_laravel.git
+ 
+composer install
+ 
+php artisan storage:link
+php artisan config:clear
+ 
+php artisan serve
